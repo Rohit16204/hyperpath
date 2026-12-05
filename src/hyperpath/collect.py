@@ -117,19 +117,33 @@ def collect(server: str, user: str, password: str, port: int = 443, insecure: bo
             r.roleId: Role(r.roleId, r.name, [ALL] if r.roleId == ROLE_ADMIN else sorted(r.privilege or []))
             for r in am.roleList
         }
-        perms = []
-        for p in am.RetrieveAllPermissions():
-            moid = p.entity._moId if p.entity is not None else None
+        perms: dict[tuple[str, str], Permission] = {}
+
+        def add(p: Any, moid: str | None) -> None:
             if moid is None or moid not in ents:
                 log.warning("skipping permission on unseen entity %s", moid)
-                continue
+                return
             if p.roleId not in roles:
                 roles[p.roleId] = Role(p.roleId, f"role{p.roleId}", [])
-            perms.append(Permission(moid, p.principal, bool(p.group), p.roleId, bool(p.propagate)))
+            perms[(moid, p.principal)] = Permission(moid, p.principal, bool(p.group), p.roleId, bool(p.propagate))
+
+        everything = list(am.RetrieveAllPermissions())
+        if all(p.entity is not None for p in everything):
+            for p in everything:
+                add(p, p.entity._moId)
+        else:
+            # some servers (e.g. vcsim) return permissions without the entity
+            # reference; ask entity by entity instead (exact, just more calls)
+            log.info("RetrieveAllPermissions lacks entities; falling back to per-entity queries")
+            by_moid = {e.moid: o for o, e in raw}
+            by_moid[root._moId] = root
+            for moid, obj in by_moid.items():
+                for p in _try(lambda obj=obj: am.RetrieveEntityPermissions(obj, False), f"perms {moid}") or []:
+                    add(p, moid)
 
         hosts = {e.moid: host_facts(o) for o, e in raw if isinstance(o, vim.HostSystem)}
         about = content.about
-        snap = Snapshot(root._moId, ents, roles, perms, hosts, {}, source=f"{about.fullName} @ {server}")
+        snap = Snapshot(root._moId, ents, roles, list(perms.values()), hosts, {}, source=f"{about.fullName} @ {server}")
         snap.validate()
         return snap
     finally:

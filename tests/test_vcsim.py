@@ -33,9 +33,8 @@ def seeded():
     dc = content.rootFolder.childEntity[0]
     vms = content.viewManager.CreateContainerView(content.rootFolder, [vim.VirtualMachine], True).view
     WaitForTask(vms[0].Rename_Task("DC01"))
-    role = am.AddAuthorizationRole(
-        name="hp-console", privIds=["System.View", "VirtualMachine.Interact.ConsoleInteract"]
-    )
+    am.AddAuthorizationRole(name="hp-console", privIds=["System.View", "VirtualMachine.Interact.ConsoleInteract"])
+    role = next(r.roleId for r in am.roleList if r.name == "hp-console")
     P = vim.AuthorizationManager.Permission
     am.SetEntityPermissions(
         content.rootFolder, [P(principal="CORP\\vSphere-Admins", group=True, roleId=-1, propagate=True)]
