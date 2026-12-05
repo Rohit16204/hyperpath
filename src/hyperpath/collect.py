@@ -119,8 +119,8 @@ def collect(server: str, user: str, password: str, port: int = 443, insecure: bo
         }
         perms = []
         for p in am.RetrieveAllPermissions():
-            moid = p.entity._moId
-            if moid not in ents:
+            moid = p.entity._moId if p.entity is not None else None
+            if moid is None or moid not in ents:
                 log.warning("skipping permission on unseen entity %s", moid)
                 continue
             if p.roleId not in roles:
