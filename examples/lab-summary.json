@@ -1,0 +1,562 @@
+{
+ "admins": [
+  "CORP\\eve",
+  "CORP\\vSphere-Admins",
+  "VSPHERE.LOCAL\\Administrators"
+ ],
+ "principals_to_root": [
+  "CORP\\Helpdesk",
+  "CORP\\alice",
+  "CORP\\carol",
+  "CORP\\it-delegates",
+  "CORP\\svc-veeam"
+ ],
+ "paths": [
+  {
+   "principal": "CORP\\Helpdesk",
+   "target": "vCenter root",
+   "hops": [
+    [
+     "CORP\\Helpdesk",
+     [
+      "ConsoleAccess"
+     ],
+     "DC01 (VirtualMachine)"
+    ],
+    [
+     "DC01 (VirtualMachine)",
+     [
+      "HostsDomainController"
+     ],
+     "CORP domain"
+    ],
+    [
+     "CORP domain",
+     [
+      "ControlsIdentity"
+     ],
+     "CORP\\eve"
+    ],
+    [
+     "CORP\\eve",
+     [
+      "FullControl"
+     ],
+     "vCenter root"
+    ]
+   ]
+  },
+  {
+   "principal": "CORP\\alice",
+   "target": "vCenter root",
+   "hops": [
+    [
+     "CORP\\alice",
+     [
+      "ConsoleAccess"
+     ],
+     "DC01 (VirtualMachine)"
+    ],
+    [
+     "DC01 (VirtualMachine)",
+     [
+      "HostsDomainController"
+     ],
+     "CORP domain"
+    ],
+    [
+     "CORP domain",
+     [
+      "ControlsIdentity"
+     ],
+     "CORP\\eve"
+    ],
+    [
+     "CORP\\eve",
+     [
+      "FullControl"
+     ],
+     "vCenter root"
+    ]
+   ]
+  },
+  {
+   "principal": "CORP\\carol",
+   "target": "vCenter root",
+   "hops": [
+    [
+     "CORP\\carol",
+     [
+      "ConsoleAccess",
+      "DiskTheft",
+      "FullControl",
+      "GuestExec"
+     ],
+     "DC01 (VirtualMachine)"
+    ],
+    [
+     "DC01 (VirtualMachine)",
+     [
+      "HostsDomainController"
+     ],
+     "CORP domain"
+    ],
+    [
+     "CORP domain",
+     [
+      "ControlsIdentity"
+     ],
+     "CORP\\eve"
+    ],
+    [
+     "CORP\\eve",
+     [
+      "FullControl"
+     ],
+     "vCenter root"
+    ]
+   ]
+  },
+  {
+   "principal": "CORP\\it-delegates",
+   "target": "vCenter root",
+   "hops": [
+    [
+     "CORP\\it-delegates",
+     [
+      "ConsoleAccess",
+      "DiskTheft",
+      "FullControl",
+      "GuestExec"
+     ],
+     "DC01 (VirtualMachine)"
+    ],
+    [
+     "DC01 (VirtualMachine)",
+     [
+      "HostsDomainController"
+     ],
+     "CORP domain"
+    ],
+    [
+     "CORP domain",
+     [
+      "ControlsIdentity"
+     ],
+     "CORP\\eve"
+    ],
+    [
+     "CORP\\eve",
+     [
+      "FullControl"
+     ],
+     "vCenter root"
+    ]
+   ]
+  },
+  {
+   "principal": "CORP\\svc-veeam",
+   "target": "vCenter root",
+   "hops": [
+    [
+     "CORP\\svc-veeam",
+     [
+      "DiskTheft"
+     ],
+     "DC01 (VirtualMachine)"
+    ],
+    [
+     "DC01 (VirtualMachine)",
+     [
+      "HostsDomainController"
+     ],
+     "CORP domain"
+    ],
+    [
+     "CORP domain",
+     [
+      "ControlsIdentity"
+     ],
+     "CORP\\eve"
+    ],
+    [
+     "CORP\\eve",
+     [
+      "FullControl"
+     ],
+     "vCenter root"
+    ]
+   ]
+  },
+  {
+   "principal": "CORP\\Helpdesk",
+   "target": "DC01 (VirtualMachine)",
+   "hops": [
+    [
+     "CORP\\Helpdesk",
+     [
+      "ConsoleAccess"
+     ],
+     "DC01 (VirtualMachine)"
+    ]
+   ]
+  },
+  {
+   "principal": "CORP\\Helpdesk",
+   "target": "DC02 (VirtualMachine)",
+   "hops": [
+    [
+     "CORP\\Helpdesk",
+     [
+      "ConsoleAccess"
+     ],
+     "DC02 (VirtualMachine)"
+    ]
+   ]
+  },
+  {
+   "principal": "CORP\\Helpdesk",
+   "target": "veeam-backup01 (VirtualMachine)",
+   "hops": [
+    [
+     "CORP\\Helpdesk",
+     [
+      "ConsoleAccess"
+     ],
+     "veeam-backup01 (VirtualMachine)"
+    ]
+   ]
+  },
+  {
+   "principal": "CORP\\alice",
+   "target": "DC01 (VirtualMachine)",
+   "hops": [
+    [
+     "CORP\\alice",
+     [
+      "ConsoleAccess"
+     ],
+     "DC01 (VirtualMachine)"
+    ]
+   ]
+  },
+  {
+   "principal": "CORP\\alice",
+   "target": "DC02 (VirtualMachine)",
+   "hops": [
+    [
+     "CORP\\alice",
+     [
+      "ConsoleAccess"
+     ],
+     "DC02 (VirtualMachine)"
+    ]
+   ]
+  },
+  {
+   "principal": "CORP\\alice",
+   "target": "veeam-backup01 (VirtualMachine)",
+   "hops": [
+    [
+     "CORP\\alice",
+     [
+      "ConsoleAccess"
+     ],
+     "veeam-backup01 (VirtualMachine)"
+    ]
+   ]
+  },
+  {
+   "principal": "CORP\\carol",
+   "target": "DC01 (VirtualMachine)",
+   "hops": [
+    [
+     "CORP\\carol",
+     [
+      "ConsoleAccess",
+      "DiskTheft",
+      "FullControl",
+      "GuestExec"
+     ],
+     "DC01 (VirtualMachine)"
+    ]
+   ]
+  },
+  {
+   "principal": "CORP\\carol",
+   "target": "DC02 (VirtualMachine)",
+   "hops": [
+    [
+     "CORP\\carol",
+     [
+      "ConsoleAccess",
+      "DiskTheft",
+      "FullControl",
+      "GuestExec"
+     ],
+     "DC02 (VirtualMachine)"
+    ]
+   ]
+  },
+  {
+   "principal": "CORP\\carol",
+   "target": "veeam-backup01 (VirtualMachine)",
+   "hops": [
+    [
+     "CORP\\carol",
+     [
+      "CanDestroy",
+      "ConsoleAccess",
+      "DiskTheft",
+      "FullControl",
+      "GuestExec"
+     ],
+     "veeam-backup01 (VirtualMachine)"
+    ]
+   ]
+  },
+  {
+   "principal": "CORP\\it-delegates",
+   "target": "DC01 (VirtualMachine)",
+   "hops": [
+    [
+     "CORP\\it-delegates",
+     [
+      "ConsoleAccess",
+      "DiskTheft",
+      "FullControl",
+      "GuestExec"
+     ],
+     "DC01 (VirtualMachine)"
+    ]
+   ]
+  },
+  {
+   "principal": "CORP\\it-delegates",
+   "target": "DC02 (VirtualMachine)",
+   "hops": [
+    [
+     "CORP\\it-delegates",
+     [
+      "ConsoleAccess",
+      "DiskTheft",
+      "FullControl",
+      "GuestExec"
+     ],
+     "DC02 (VirtualMachine)"
+    ]
+   ]
+  },
+  {
+   "principal": "CORP\\it-delegates",
+   "target": "veeam-backup01 (VirtualMachine)",
+   "hops": [
+    [
+     "CORP\\it-delegates",
+     [
+      "CanDestroy",
+      "ConsoleAccess",
+      "DiskTheft",
+      "FullControl",
+      "GuestExec"
+     ],
+     "veeam-backup01 (VirtualMachine)"
+    ]
+   ]
+  },
+  {
+   "principal": "CORP\\svc-veeam",
+   "target": "DC01 (VirtualMachine)",
+   "hops": [
+    [
+     "CORP\\svc-veeam",
+     [
+      "DiskTheft"
+     ],
+     "DC01 (VirtualMachine)"
+    ]
+   ]
+  },
+  {
+   "principal": "CORP\\svc-veeam",
+   "target": "DC02 (VirtualMachine)",
+   "hops": [
+    [
+     "CORP\\svc-veeam",
+     [
+      "DiskTheft"
+     ],
+     "DC02 (VirtualMachine)"
+    ]
+   ]
+  },
+  {
+   "principal": "CORP\\svc-veeam",
+   "target": "veeam-backup01 (VirtualMachine)",
+   "hops": [
+    [
+     "CORP\\svc-veeam",
+     [
+      "CanDestroy",
+      "DiskTheft"
+     ],
+     "veeam-backup01 (VirtualMachine)"
+    ]
+   ]
+  }
+ ],
+ "blast_radius": {
+  "CORP\\AppTeam": {
+   "direct_vms": 6,
+   "transitive_vms": 6,
+   "total_vms": 12,
+   "hosts_disarmable": 0
+  },
+  "CORP\\Domain Users": {
+   "direct_vms": 0,
+   "transitive_vms": 0,
+   "total_vms": 12,
+   "hosts_disarmable": 0
+  },
+  "CORP\\Helpdesk": {
+   "direct_vms": 0,
+   "transitive_vms": 12,
+   "total_vms": 12,
+   "hosts_disarmable": 0
+  },
+  "CORP\\alice": {
+   "direct_vms": 0,
+   "transitive_vms": 12,
+   "total_vms": 12,
+   "hosts_disarmable": 0
+  },
+  "CORP\\bob": {
+   "direct_vms": 6,
+   "transitive_vms": 6,
+   "total_vms": 12,
+   "hosts_disarmable": 0
+  },
+  "CORP\\carol": {
+   "direct_vms": 12,
+   "transitive_vms": 12,
+   "total_vms": 12,
+   "hosts_disarmable": 3
+  },
+  "CORP\\dave": {
+   "direct_vms": 0,
+   "transitive_vms": 0,
+   "total_vms": 12,
+   "hosts_disarmable": 2
+  },
+  "CORP\\esx-ops": {
+   "direct_vms": 0,
+   "transitive_vms": 0,
+   "total_vms": 12,
+   "hosts_disarmable": 2
+  },
+  "CORP\\eve": {
+   "direct_vms": 12,
+   "transitive_vms": 12,
+   "total_vms": 12,
+   "hosts_disarmable": 3
+  },
+  "CORP\\it-delegates": {
+   "direct_vms": 12,
+   "transitive_vms": 12,
+   "total_vms": 12,
+   "hosts_disarmable": 3
+  },
+  "CORP\\svc-veeam": {
+   "direct_vms": 12,
+   "transitive_vms": 12,
+   "total_vms": 12,
+   "hosts_disarmable": 0
+  },
+  "CORP\\vSphere-Admins": {
+   "direct_vms": 12,
+   "transitive_vms": 12,
+   "total_vms": 12,
+   "hosts_disarmable": 3
+  },
+  "VSPHERE.LOCAL\\Administrators": {
+   "direct_vms": 12,
+   "transitive_vms": 12,
+   "total_vms": 12,
+   "hosts_disarmable": 3
+  }
+ },
+ "hardening_failures": [
+  {
+   "host": "esx02.corp.local",
+   "rule": "HP-ESX-01",
+   "severity": "critical"
+  },
+  {
+   "host": "esx02.corp.local",
+   "rule": "HP-ESX-02",
+   "severity": "high"
+  },
+  {
+   "host": "esx02.corp.local",
+   "rule": "HP-ESX-03",
+   "severity": "high"
+  },
+  {
+   "host": "esx02.corp.local",
+   "rule": "HP-ESX-04",
+   "severity": "medium"
+  },
+  {
+   "host": "esx02.corp.local",
+   "rule": "HP-ESX-06",
+   "severity": "medium"
+  },
+  {
+   "host": "esx02.corp.local",
+   "rule": "HP-ESX-07",
+   "severity": "high"
+  },
+  {
+   "host": "esx02.corp.local",
+   "rule": "HP-ESX-08",
+   "severity": "medium"
+  },
+  {
+   "host": "esx02.corp.local",
+   "rule": "HP-ESX-09",
+   "severity": "medium"
+  },
+  {
+   "host": "esx02.corp.local",
+   "rule": "HP-ESX-10",
+   "severity": "high"
+  },
+  {
+   "host": "esx03.corp.local",
+   "rule": "HP-ESX-02",
+   "severity": "high"
+  }
+ ],
+ "fix_plan": {
+  "verified": true,
+  "paths_before": 20,
+  "paths_after": 0,
+  "remove": [
+   {
+    "entity": "datacenter-1",
+    "principal": "CORP\\it-delegates",
+    "role": 1005
+   },
+   {
+    "entity": "group-v1",
+    "principal": "CORP\\Helpdesk",
+    "role": 1001
+   },
+   {
+    "entity": "group-s1",
+    "principal": "CORP\\svc-veeam",
+    "role": 1002
+   }
+  ]
+ }
+}

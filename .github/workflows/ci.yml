@@ -1,0 +1,34 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - uses: actions/setup-go@v5
+        with:
+          go-version: stable
+      - name: Start VMware vCenter simulator (vcsim)
+        run: |
+          go install github.com/vmware/govmomi/vcsim@latest
+          "$(go env GOPATH)/bin/vcsim" -l 127.0.0.1:8989 &
+          for i in $(seq 1 30); do curl -ks https://127.0.0.1:8989/about >/dev/null && break; sleep 1; done
+      - run: pip install -e ".[dev]"
+      - run: ruff check src tests && ruff format --check src tests
+      - name: Tests (unit + property + vcsim end-to-end)
+        env:
+          VCSIM_HOST: 127.0.0.1
+          VCSIM_PORT: "8989"
+        run: pytest -q -rs
+      - name: Demo smoke test
+        run: hyperpath demo --no-fix > /dev/null

@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hyperpath"
+version = "0.1.0"
+description = "Attack paths, ransomware blast radius and verified fix plans for VMware vSphere / ESXi"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Rohit" }]
+keywords = ["vmware", "vsphere", "esxi", "security", "ransomware", "attack-path", "bloodhound"]
+dependencies = ["pyvmomi>=8.0", "networkx>=3.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "hypothesis>=6", "ruff>=0.4"]
+
+[project.scripts]
+hyperpath = "hyperpath.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Rohit16204/hyperpath"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501", "B905"]  # formatter owns line length
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

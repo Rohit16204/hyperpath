@@ -1,0 +1,502 @@
+{
+ "entities": [
+  {
+   "alt_parents": [],
+   "datastores": [],
+   "host": null,
+   "moid": "group-d1",
+   "name": "Datacenters",
+   "parent": null,
+   "type": "Folder"
+  },
+  {
+   "alt_parents": [],
+   "datastores": [],
+   "host": null,
+   "moid": "datacenter-1",
+   "name": "HQ",
+   "parent": "group-d1",
+   "type": "Datacenter"
+  },
+  {
+   "alt_parents": [],
+   "datastores": [],
+   "host": null,
+   "moid": "group-v1",
+   "name": "vm",
+   "parent": "datacenter-1",
+   "type": "Folder"
+  },
+  {
+   "alt_parents": [],
+   "datastores": [],
+   "host": null,
+   "moid": "group-h1",
+   "name": "host",
+   "parent": "datacenter-1",
+   "type": "Folder"
+  },
+  {
+   "alt_parents": [],
+   "datastores": [],
+   "host": null,
+   "moid": "group-s1",
+   "name": "datastore",
+   "parent": "datacenter-1",
+   "type": "Folder"
+  },
+  {
+   "alt_parents": [],
+   "datastores": [],
+   "host": null,
+   "moid": "domain-c1",
+   "name": "Prod",
+   "parent": "group-h1",
+   "type": "ClusterComputeResource"
+  },
+  {
+   "alt_parents": [],
+   "datastores": [],
+   "host": null,
+   "moid": "resgroup-1",
+   "name": "Resources",
+   "parent": "domain-c1",
+   "type": "ResourcePool"
+  },
+  {
+   "alt_parents": [],
+   "datastores": [],
+   "host": null,
+   "moid": "host-1",
+   "name": "esx01.corp.local",
+   "parent": "domain-c1",
+   "type": "HostSystem"
+  },
+  {
+   "alt_parents": [],
+   "datastores": [],
+   "host": null,
+   "moid": "host-2",
+   "name": "esx02.corp.local",
+   "parent": "domain-c1",
+   "type": "HostSystem"
+  },
+  {
+   "alt_parents": [],
+   "datastores": [],
+   "host": null,
+   "moid": "host-3",
+   "name": "esx03.corp.local",
+   "parent": "domain-c1",
+   "type": "HostSystem"
+  },
+  {
+   "alt_parents": [],
+   "datastores": [],
+   "host": null,
+   "moid": "datastore-1",
+   "name": "vsanDatastore",
+   "parent": "group-s1",
+   "type": "Datastore"
+  },
+  {
+   "alt_parents": [],
+   "datastores": [],
+   "host": null,
+   "moid": "datastore-2",
+   "name": "backup-repo",
+   "parent": "group-s1",
+   "type": "Datastore"
+  },
+  {
+   "alt_parents": [],
+   "datastores": [],
+   "host": null,
+   "moid": "group-v2",
+   "name": "Infra",
+   "parent": "group-v1",
+   "type": "Folder"
+  },
+  {
+   "alt_parents": [],
+   "datastores": [],
+   "host": null,
+   "moid": "group-v3",
+   "name": "Apps",
+   "parent": "group-v1",
+   "type": "Folder"
+  },
+  {
+   "alt_parents": [],
+   "datastores": [],
+   "host": null,
+   "moid": "group-v4",
+   "name": "Helpdesk-VDI",
+   "parent": "group-v1",
+   "type": "Folder"
+  },
+  {
+   "alt_parents": [
+    "resgroup-1"
+   ],
+   "datastores": [
+    "datastore-1"
+   ],
+   "host": "host-1",
+   "moid": "vm-1",
+   "name": "DC01",
+   "parent": "group-v2",
+   "type": "VirtualMachine"
+  },
+  {
+   "alt_parents": [
+    "resgroup-1"
+   ],
+   "datastores": [
+    "datastore-1"
+   ],
+   "host": "host-2",
+   "moid": "vm-2",
+   "name": "DC02",
+   "parent": "group-v2",
+   "type": "VirtualMachine"
+  },
+  {
+   "alt_parents": [
+    "resgroup-1"
+   ],
+   "datastores": [
+    "datastore-1",
+    "datastore-2"
+   ],
+   "host": "host-3",
+   "moid": "vm-3",
+   "name": "veeam-backup01",
+   "parent": "group-v2",
+   "type": "VirtualMachine"
+  },
+  {
+   "alt_parents": [
+    "resgroup-1"
+   ],
+   "datastores": [
+    "datastore-1"
+   ],
+   "host": "host-1",
+   "moid": "vm-10",
+   "name": "web01",
+   "parent": "group-v3",
+   "type": "VirtualMachine"
+  },
+  {
+   "alt_parents": [
+    "resgroup-1"
+   ],
+   "datastores": [
+    "datastore-1"
+   ],
+   "host": "host-2",
+   "moid": "vm-11",
+   "name": "web02",
+   "parent": "group-v3",
+   "type": "VirtualMachine"
+  },
+  {
+   "alt_parents": [
+    "resgroup-1"
+   ],
+   "datastores": [
+    "datastore-1"
+   ],
+   "host": "host-3",
+   "moid": "vm-12",
+   "name": "web03",
+   "parent": "group-v3",
+   "type": "VirtualMachine"
+  },
+  {
+   "alt_parents": [
+    "resgroup-1"
+   ],
+   "datastores": [
+    "datastore-1"
+   ],
+   "host": "host-1",
+   "moid": "vm-13",
+   "name": "web04",
+   "parent": "group-v3",
+   "type": "VirtualMachine"
+  },
+  {
+   "alt_parents": [
+    "resgroup-1"
+   ],
+   "datastores": [
+    "datastore-1"
+   ],
+   "host": "host-2",
+   "moid": "vm-20",
+   "name": "db01",
+   "parent": "group-v3",
+   "type": "VirtualMachine"
+  },
+  {
+   "alt_parents": [
+    "resgroup-1"
+   ],
+   "datastores": [
+    "datastore-1"
+   ],
+   "host": "host-3",
+   "moid": "vm-21",
+   "name": "db02",
+   "parent": "group-v3",
+   "type": "VirtualMachine"
+  },
+  {
+   "alt_parents": [
+    "resgroup-1"
+   ],
+   "datastores": [
+    "datastore-1"
+   ],
+   "host": "host-1",
+   "moid": "vm-30",
+   "name": "vdi01",
+   "parent": "group-v4",
+   "type": "VirtualMachine"
+  },
+  {
+   "alt_parents": [
+    "resgroup-1"
+   ],
+   "datastores": [
+    "datastore-1"
+   ],
+   "host": "host-2",
+   "moid": "vm-31",
+   "name": "vdi02",
+   "parent": "group-v4",
+   "type": "VirtualMachine"
+  },
+  {
+   "alt_parents": [
+    "resgroup-1"
+   ],
+   "datastores": [
+    "datastore-1"
+   ],
+   "host": "host-3",
+   "moid": "vm-32",
+   "name": "vdi03",
+   "parent": "group-v4",
+   "type": "VirtualMachine"
+  }
+ ],
+ "hosts": [
+  {
+   "account_lock_failures": 5,
+   "exec_installed_only": true,
+   "host": "host-1",
+   "lockdown_mode": "lockdownNormal",
+   "mob_enabled": false,
+   "shell_running": false,
+   "shell_timeout": 600,
+   "ssh_policy": "off",
+   "ssh_running": false,
+   "syslog_host": "tcp://siem.corp.local:514",
+   "version": "8.0.3"
+  },
+  {
+   "account_lock_failures": 0,
+   "exec_installed_only": false,
+   "host": "host-2",
+   "lockdown_mode": "lockdownDisabled",
+   "mob_enabled": true,
+   "shell_running": false,
+   "shell_timeout": 0,
+   "ssh_policy": "on",
+   "ssh_running": true,
+   "syslog_host": "",
+   "version": "7.0.3"
+  },
+  {
+   "account_lock_failures": 5,
+   "exec_installed_only": null,
+   "host": "host-3",
+   "lockdown_mode": "lockdownDisabled",
+   "mob_enabled": null,
+   "shell_running": false,
+   "shell_timeout": 900,
+   "ssh_policy": "off",
+   "ssh_running": false,
+   "syslog_host": null,
+   "version": "8.0.2"
+  }
+ ],
+ "memberships": {
+  "CORP\\alice": [
+   "CORP\\Helpdesk",
+   "CORP\\Domain Users"
+  ],
+  "CORP\\bob": [
+   "CORP\\AppTeam",
+   "CORP\\Domain Users"
+  ],
+  "CORP\\carol": [
+   "CORP\\it-delegates",
+   "CORP\\Domain Users"
+  ],
+  "CORP\\dave": [
+   "CORP\\esx-ops",
+   "CORP\\Domain Users"
+  ],
+  "CORP\\eve": [
+   "CORP\\vSphere-Admins",
+   "CORP\\Domain Users"
+  ]
+ },
+ "permissions": [
+  {
+   "entity": "group-d1",
+   "group": true,
+   "principal": "VSPHERE.LOCAL\\Administrators",
+   "propagate": true,
+   "role": -1
+  },
+  {
+   "entity": "group-d1",
+   "group": true,
+   "principal": "CORP\\vSphere-Admins",
+   "propagate": true,
+   "role": -1
+  },
+  {
+   "entity": "group-d1",
+   "group": true,
+   "principal": "CORP\\Domain Users",
+   "propagate": true,
+   "role": -2
+  },
+  {
+   "entity": "group-v1",
+   "group": true,
+   "principal": "CORP\\Helpdesk",
+   "propagate": true,
+   "role": 1001
+  },
+  {
+   "entity": "group-v2",
+   "group": true,
+   "principal": "CORP\\Helpdesk",
+   "propagate": false,
+   "role": -5
+  },
+  {
+   "entity": "group-v3",
+   "group": true,
+   "principal": "CORP\\AppTeam",
+   "propagate": true,
+   "role": 1003
+  },
+  {
+   "entity": "group-s1",
+   "group": false,
+   "principal": "CORP\\svc-veeam",
+   "propagate": true,
+   "role": 1002
+  },
+  {
+   "entity": "domain-c1",
+   "group": true,
+   "principal": "CORP\\esx-ops",
+   "propagate": true,
+   "role": 1004
+  },
+  {
+   "entity": "datacenter-1",
+   "group": true,
+   "principal": "CORP\\it-delegates",
+   "propagate": true,
+   "role": 1005
+  }
+ ],
+ "roles": [
+  {
+   "id": -1,
+   "name": "Admin",
+   "privileges": [
+    "*"
+   ]
+  },
+  {
+   "id": -2,
+   "name": "ReadOnly",
+   "privileges": [
+    "System.Anonymous",
+    "System.View",
+    "System.Read"
+   ]
+  },
+  {
+   "id": -5,
+   "name": "NoAccess",
+   "privileges": []
+  },
+  {
+   "id": 1001,
+   "name": "VM Console User",
+   "privileges": [
+    "System.View",
+    "VirtualMachine.Interact.ConsoleInteract",
+    "VirtualMachine.Interact.PowerOn",
+    "VirtualMachine.Interact.PowerOff"
+   ]
+  },
+  {
+   "id": 1002,
+   "name": "Backup Operator",
+   "privileges": [
+    "System.View",
+    "Datastore.Browse",
+    "Datastore.FileManagement",
+    "VirtualMachine.State.CreateSnapshot",
+    "VirtualMachine.State.RemoveSnapshot",
+    "VirtualMachine.Provisioning.GetVmFiles"
+   ]
+  },
+  {
+   "id": 1003,
+   "name": "App Deployer",
+   "privileges": [
+    "System.View",
+    "VirtualMachine.Inventory.Create",
+    "VirtualMachine.Inventory.Delete",
+    "VirtualMachine.Config.Settings",
+    "VirtualMachine.GuestOperations.Execute"
+   ]
+  },
+  {
+   "id": 1004,
+   "name": "Host Maintainer",
+   "privileges": [
+    "System.View",
+    "Host.Config.NetService",
+    "Host.Config.Settings",
+    "Host.Config.AdvancedConfig",
+    "Host.Config.Maintenance"
+   ]
+  },
+  {
+   "id": 1005,
+   "name": "Delegated Folder Admin",
+   "privileges": [
+    "System.View",
+    "Authorization.ModifyPermissions",
+    "VirtualMachine.Inventory.Create"
+   ]
+  }
+ ],
+ "root": "group-d1",
+ "source": "hyperpath lab"
+}

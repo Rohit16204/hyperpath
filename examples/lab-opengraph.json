@@ -1,0 +1,2282 @@
+{
+ "metadata": {
+  "source_kind": "VSphere"
+ },
+ "graph": {
+  "nodes": [
+   {
+    "id": "e:group-d1",
+    "kinds": [
+     "VSphereRoot",
+     "VSphere"
+    ],
+    "properties": {
+     "name": "vCenter root",
+     "hyperpath_id": "e:group-d1",
+     "moid": "group-d1",
+     "type": "Folder"
+    }
+   },
+   {
+    "id": "p:CORP\\AppTeam",
+    "kinds": [
+     "VSphereGroup",
+     "VSphere"
+    ],
+    "properties": {
+     "name": "CORP\\AppTeam",
+     "hyperpath_id": "p:CORP\\AppTeam"
+    }
+   },
+   {
+    "id": "p:CORP\\Domain Users",
+    "kinds": [
+     "VSphereGroup",
+     "VSphere"
+    ],
+    "properties": {
+     "name": "CORP\\Domain Users",
+     "hyperpath_id": "p:CORP\\Domain Users"
+    }
+   },
+   {
+    "id": "p:CORP\\Helpdesk",
+    "kinds": [
+     "VSphereGroup",
+     "VSphere"
+    ],
+    "properties": {
+     "name": "CORP\\Helpdesk",
+     "hyperpath_id": "p:CORP\\Helpdesk"
+    }
+   },
+   {
+    "id": "p:CORP\\alice",
+    "kinds": [
+     "VSphereUser",
+     "VSphere"
+    ],
+    "properties": {
+     "name": "CORP\\alice",
+     "hyperpath_id": "p:CORP\\alice"
+    }
+   },
+   {
+    "id": "p:CORP\\bob",
+    "kinds": [
+     "VSphereUser",
+     "VSphere"
+    ],
+    "properties": {
+     "name": "CORP\\bob",
+     "hyperpath_id": "p:CORP\\bob"
+    }
+   },
+   {
+    "id": "p:CORP\\carol",
+    "kinds": [
+     "VSphereUser",
+     "VSphere"
+    ],
+    "properties": {
+     "name": "CORP\\carol",
+     "hyperpath_id": "p:CORP\\carol"
+    }
+   },
+   {
+    "id": "p:CORP\\dave",
+    "kinds": [
+     "VSphereUser",
+     "VSphere"
+    ],
+    "properties": {
+     "name": "CORP\\dave",
+     "hyperpath_id": "p:CORP\\dave"
+    }
+   },
+   {
+    "id": "p:CORP\\esx-ops",
+    "kinds": [
+     "VSphereGroup",
+     "VSphere"
+    ],
+    "properties": {
+     "name": "CORP\\esx-ops",
+     "hyperpath_id": "p:CORP\\esx-ops"
+    }
+   },
+   {
+    "id": "p:CORP\\eve",
+    "kinds": [
+     "VSphereUser",
+     "VSphere"
+    ],
+    "properties": {
+     "name": "CORP\\eve",
+     "hyperpath_id": "p:CORP\\eve"
+    }
+   },
+   {
+    "id": "p:CORP\\it-delegates",
+    "kinds": [
+     "VSphereGroup",
+     "VSphere"
+    ],
+    "properties": {
+     "name": "CORP\\it-delegates",
+     "hyperpath_id": "p:CORP\\it-delegates"
+    }
+   },
+   {
+    "id": "p:CORP\\svc-veeam",
+    "kinds": [
+     "VSphereUser",
+     "VSphere"
+    ],
+    "properties": {
+     "name": "CORP\\svc-veeam",
+     "hyperpath_id": "p:CORP\\svc-veeam"
+    }
+   },
+   {
+    "id": "p:CORP\\vSphere-Admins",
+    "kinds": [
+     "VSphereGroup",
+     "VSphere"
+    ],
+    "properties": {
+     "name": "CORP\\vSphere-Admins",
+     "hyperpath_id": "p:CORP\\vSphere-Admins"
+    }
+   },
+   {
+    "id": "p:VSPHERE.LOCAL\\Administrators",
+    "kinds": [
+     "VSphereGroup",
+     "VSphere"
+    ],
+    "properties": {
+     "name": "VSPHERE.LOCAL\\Administrators",
+     "hyperpath_id": "p:VSPHERE.LOCAL\\Administrators"
+    }
+   },
+   {
+    "id": "d:CORP",
+    "kinds": [
+     "IdentityDomain",
+     "VSphere"
+    ],
+    "properties": {
+     "name": "CORP domain",
+     "hyperpath_id": "d:CORP"
+    }
+   },
+   {
+    "id": "e:vm-1",
+    "kinds": [
+     "VSphereVM",
+     "VSphere"
+    ],
+    "properties": {
+     "name": "DC01 (VirtualMachine)",
+     "hyperpath_id": "e:vm-1",
+     "moid": "vm-1",
+     "type": "VirtualMachine"
+    }
+   },
+   {
+    "id": "e:vm-3",
+    "kinds": [
+     "VSphereVM",
+     "VSphere"
+    ],
+    "properties": {
+     "name": "veeam-backup01 (VirtualMachine)",
+     "hyperpath_id": "e:vm-3",
+     "moid": "vm-3",
+     "type": "VirtualMachine"
+    }
+   },
+   {
+    "id": "e:vm-2",
+    "kinds": [
+     "VSphereVM",
+     "VSphere"
+    ],
+    "properties": {
+     "name": "DC02 (VirtualMachine)",
+     "hyperpath_id": "e:vm-2",
+     "moid": "vm-2",
+     "type": "VirtualMachine"
+    }
+   },
+   {
+    "id": "e:host-1",
+    "kinds": [
+     "VSphereHost",
+     "VSphere"
+    ],
+    "properties": {
+     "name": "esx01.corp.local (HostSystem)",
+     "hyperpath_id": "e:host-1",
+     "moid": "host-1",
+     "type": "HostSystem"
+    }
+   },
+   {
+    "id": "e:host-2",
+    "kinds": [
+     "VSphereHost",
+     "VSphere"
+    ],
+    "properties": {
+     "name": "esx02.corp.local (HostSystem)",
+     "hyperpath_id": "e:host-2",
+     "moid": "host-2",
+     "type": "HostSystem"
+    }
+   },
+   {
+    "id": "e:host-3",
+    "kinds": [
+     "VSphereHost",
+     "VSphere"
+    ],
+    "properties": {
+     "name": "esx03.corp.local (HostSystem)",
+     "hyperpath_id": "e:host-3",
+     "moid": "host-3",
+     "type": "HostSystem"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "kind": "VSContains",
+    "start": {
+     "value": "e:group-d1",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-1",
+     "match_by": "id"
+    },
+    "properties": {}
+   },
+   {
+    "kind": "VSContains",
+    "start": {
+     "value": "e:group-d1",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-3",
+     "match_by": "id"
+    },
+    "properties": {}
+   },
+   {
+    "kind": "VSContains",
+    "start": {
+     "value": "e:group-d1",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-2",
+     "match_by": "id"
+    },
+    "properties": {}
+   },
+   {
+    "kind": "VSContains",
+    "start": {
+     "value": "e:group-d1",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:host-1",
+     "match_by": "id"
+    },
+    "properties": {}
+   },
+   {
+    "kind": "VSContains",
+    "start": {
+     "value": "e:group-d1",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:host-2",
+     "match_by": "id"
+    },
+    "properties": {}
+   },
+   {
+    "kind": "VSContains",
+    "start": {
+     "value": "e:group-d1",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:host-3",
+     "match_by": "id"
+    },
+    "properties": {}
+   },
+   {
+    "kind": "VSConsoleAccess",
+    "start": {
+     "value": "p:CORP\\Helpdesk",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "interactive console (keyboard/video), e.g. boot to recovery",
+     "granted_by": [
+      "CORP\\Helpdesk@group-v1#role1001"
+     ]
+    }
+   },
+   {
+    "kind": "VSConsoleAccess",
+    "start": {
+     "value": "p:CORP\\Helpdesk",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-2",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "interactive console (keyboard/video), e.g. boot to recovery",
+     "granted_by": [
+      "CORP\\Helpdesk@group-v1#role1001"
+     ]
+    }
+   },
+   {
+    "kind": "VSConsoleAccess",
+    "start": {
+     "value": "p:CORP\\Helpdesk",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "interactive console (keyboard/video), e.g. boot to recovery",
+     "granted_by": [
+      "CORP\\Helpdesk@group-v1#role1001"
+     ]
+    }
+   },
+   {
+    "kind": "VSMemberOf",
+    "start": {
+     "value": "p:CORP\\alice",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "p:CORP\\Helpdesk",
+     "match_by": "id"
+    },
+    "properties": {}
+   },
+   {
+    "kind": "VSMemberOf",
+    "start": {
+     "value": "p:CORP\\alice",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "p:CORP\\Domain Users",
+     "match_by": "id"
+    },
+    "properties": {}
+   },
+   {
+    "kind": "VSConsoleAccess",
+    "start": {
+     "value": "p:CORP\\alice",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "interactive console (keyboard/video), e.g. boot to recovery",
+     "granted_by": [
+      "CORP\\Helpdesk@group-v1#role1001"
+     ]
+    }
+   },
+   {
+    "kind": "VSConsoleAccess",
+    "start": {
+     "value": "p:CORP\\alice",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-2",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "interactive console (keyboard/video), e.g. boot to recovery",
+     "granted_by": [
+      "CORP\\Helpdesk@group-v1#role1001"
+     ]
+    }
+   },
+   {
+    "kind": "VSConsoleAccess",
+    "start": {
+     "value": "p:CORP\\alice",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "interactive console (keyboard/video), e.g. boot to recovery",
+     "granted_by": [
+      "CORP\\Helpdesk@group-v1#role1001"
+     ]
+    }
+   },
+   {
+    "kind": "VSMemberOf",
+    "start": {
+     "value": "p:CORP\\bob",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "p:CORP\\AppTeam",
+     "match_by": "id"
+    },
+    "properties": {}
+   },
+   {
+    "kind": "VSMemberOf",
+    "start": {
+     "value": "p:CORP\\bob",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "p:CORP\\Domain Users",
+     "match_by": "id"
+    },
+    "properties": {}
+   },
+   {
+    "kind": "VSMemberOf",
+    "start": {
+     "value": "p:CORP\\carol",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "p:CORP\\it-delegates",
+     "match_by": "id"
+    },
+    "properties": {}
+   },
+   {
+    "kind": "VSMemberOf",
+    "start": {
+     "value": "p:CORP\\carol",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "p:CORP\\Domain Users",
+     "match_by": "id"
+    },
+    "properties": {}
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:CORP\\carol",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:host-1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the host",
+     "granted_by": [
+      "CORP\\it-delegates@datacenter-1#role1005"
+     ]
+    }
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:CORP\\carol",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:host-2",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the host",
+     "granted_by": [
+      "CORP\\it-delegates@datacenter-1#role1005"
+     ]
+    }
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:CORP\\carol",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:host-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the host",
+     "granted_by": [
+      "CORP\\it-delegates@datacenter-1#role1005"
+     ]
+    }
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:CORP\\carol",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "CORP\\it-delegates@datacenter-1#role1005"
+     ]
+    }
+   },
+   {
+    "kind": "VSGuestExec",
+    "start": {
+     "value": "p:CORP\\carol",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "CORP\\it-delegates@datacenter-1#role1005"
+     ]
+    }
+   },
+   {
+    "kind": "VSConsoleAccess",
+    "start": {
+     "value": "p:CORP\\carol",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "CORP\\it-delegates@datacenter-1#role1005"
+     ]
+    }
+   },
+   {
+    "kind": "VSDiskTheft",
+    "start": {
+     "value": "p:CORP\\carol",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "CORP\\it-delegates@datacenter-1#role1005"
+     ]
+    }
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:CORP\\carol",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-2",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "CORP\\it-delegates@datacenter-1#role1005"
+     ]
+    }
+   },
+   {
+    "kind": "VSGuestExec",
+    "start": {
+     "value": "p:CORP\\carol",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-2",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "CORP\\it-delegates@datacenter-1#role1005"
+     ]
+    }
+   },
+   {
+    "kind": "VSConsoleAccess",
+    "start": {
+     "value": "p:CORP\\carol",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-2",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "CORP\\it-delegates@datacenter-1#role1005"
+     ]
+    }
+   },
+   {
+    "kind": "VSDiskTheft",
+    "start": {
+     "value": "p:CORP\\carol",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-2",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "CORP\\it-delegates@datacenter-1#role1005"
+     ]
+    }
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:CORP\\carol",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks; delete/overwrite files on datastore vsanDatastore",
+     "granted_by": [
+      "CORP\\it-delegates@datacenter-1#role1005"
+     ]
+    }
+   },
+   {
+    "kind": "VSGuestExec",
+    "start": {
+     "value": "p:CORP\\carol",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks; delete/overwrite files on datastore vsanDatastore",
+     "granted_by": [
+      "CORP\\it-delegates@datacenter-1#role1005"
+     ]
+    }
+   },
+   {
+    "kind": "VSConsoleAccess",
+    "start": {
+     "value": "p:CORP\\carol",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks; delete/overwrite files on datastore vsanDatastore",
+     "granted_by": [
+      "CORP\\it-delegates@datacenter-1#role1005"
+     ]
+    }
+   },
+   {
+    "kind": "VSDiskTheft",
+    "start": {
+     "value": "p:CORP\\carol",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks; delete/overwrite files on datastore vsanDatastore",
+     "granted_by": [
+      "CORP\\it-delegates@datacenter-1#role1005"
+     ]
+    }
+   },
+   {
+    "kind": "VSCanDestroy",
+    "start": {
+     "value": "p:CORP\\carol",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks; delete/overwrite files on datastore vsanDatastore",
+     "granted_by": [
+      "CORP\\it-delegates@datacenter-1#role1005"
+     ]
+    }
+   },
+   {
+    "kind": "VSMemberOf",
+    "start": {
+     "value": "p:CORP\\dave",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "p:CORP\\esx-ops",
+     "match_by": "id"
+    },
+    "properties": {}
+   },
+   {
+    "kind": "VSMemberOf",
+    "start": {
+     "value": "p:CORP\\dave",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "p:CORP\\Domain Users",
+     "match_by": "id"
+    },
+    "properties": {}
+   },
+   {
+    "kind": "VSCanDisarmHost",
+    "start": {
+     "value": "p:CORP\\dave",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:host-1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "can exit lockdown mode, start SSH / ESXi Shell, turn off VMkernel.Boot.execInstalledOnly",
+     "granted_by": [
+      "CORP\\esx-ops@domain-c1#role1004"
+     ]
+    }
+   },
+   {
+    "kind": "VSCanDisarmHost",
+    "start": {
+     "value": "p:CORP\\dave",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:host-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "can start SSH / ESXi Shell, turn off VMkernel.Boot.execInstalledOnly",
+     "granted_by": [
+      "CORP\\esx-ops@domain-c1#role1004"
+     ]
+    }
+   },
+   {
+    "kind": "VSCanDisarmHost",
+    "start": {
+     "value": "p:CORP\\esx-ops",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:host-1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "can exit lockdown mode, start SSH / ESXi Shell, turn off VMkernel.Boot.execInstalledOnly",
+     "granted_by": [
+      "CORP\\esx-ops@domain-c1#role1004"
+     ]
+    }
+   },
+   {
+    "kind": "VSCanDisarmHost",
+    "start": {
+     "value": "p:CORP\\esx-ops",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:host-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "can start SSH / ESXi Shell, turn off VMkernel.Boot.execInstalledOnly",
+     "granted_by": [
+      "CORP\\esx-ops@domain-c1#role1004"
+     ]
+    }
+   },
+   {
+    "kind": "VSMemberOf",
+    "start": {
+     "value": "p:CORP\\eve",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "p:CORP\\vSphere-Admins",
+     "match_by": "id"
+    },
+    "properties": {}
+   },
+   {
+    "kind": "VSMemberOf",
+    "start": {
+     "value": "p:CORP\\eve",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "p:CORP\\Domain Users",
+     "match_by": "id"
+    },
+    "properties": {}
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:CORP\\eve",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:group-d1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator on the vCenter root",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1",
+      "CORP\\Domain Users@group-d1#role-2"
+     ]
+    }
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:CORP\\eve",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:host-1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the host",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1",
+      "CORP\\Domain Users@group-d1#role-2"
+     ]
+    }
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:CORP\\eve",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:host-2",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the host",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1",
+      "CORP\\Domain Users@group-d1#role-2"
+     ]
+    }
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:CORP\\eve",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:host-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the host",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1",
+      "CORP\\Domain Users@group-d1#role-2"
+     ]
+    }
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:CORP\\eve",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1",
+      "CORP\\Domain Users@group-d1#role-2"
+     ]
+    }
+   },
+   {
+    "kind": "VSGuestExec",
+    "start": {
+     "value": "p:CORP\\eve",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1",
+      "CORP\\Domain Users@group-d1#role-2"
+     ]
+    }
+   },
+   {
+    "kind": "VSConsoleAccess",
+    "start": {
+     "value": "p:CORP\\eve",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1",
+      "CORP\\Domain Users@group-d1#role-2"
+     ]
+    }
+   },
+   {
+    "kind": "VSDiskTheft",
+    "start": {
+     "value": "p:CORP\\eve",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1",
+      "CORP\\Domain Users@group-d1#role-2"
+     ]
+    }
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:CORP\\eve",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-2",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1",
+      "CORP\\Domain Users@group-d1#role-2"
+     ]
+    }
+   },
+   {
+    "kind": "VSGuestExec",
+    "start": {
+     "value": "p:CORP\\eve",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-2",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1",
+      "CORP\\Domain Users@group-d1#role-2"
+     ]
+    }
+   },
+   {
+    "kind": "VSConsoleAccess",
+    "start": {
+     "value": "p:CORP\\eve",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-2",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1",
+      "CORP\\Domain Users@group-d1#role-2"
+     ]
+    }
+   },
+   {
+    "kind": "VSDiskTheft",
+    "start": {
+     "value": "p:CORP\\eve",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-2",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1",
+      "CORP\\Domain Users@group-d1#role-2"
+     ]
+    }
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:CORP\\eve",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks; delete/overwrite files on datastore vsanDatastore",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1",
+      "CORP\\Domain Users@group-d1#role-2"
+     ]
+    }
+   },
+   {
+    "kind": "VSGuestExec",
+    "start": {
+     "value": "p:CORP\\eve",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks; delete/overwrite files on datastore vsanDatastore",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1",
+      "CORP\\Domain Users@group-d1#role-2"
+     ]
+    }
+   },
+   {
+    "kind": "VSConsoleAccess",
+    "start": {
+     "value": "p:CORP\\eve",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks; delete/overwrite files on datastore vsanDatastore",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1",
+      "CORP\\Domain Users@group-d1#role-2"
+     ]
+    }
+   },
+   {
+    "kind": "VSDiskTheft",
+    "start": {
+     "value": "p:CORP\\eve",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks; delete/overwrite files on datastore vsanDatastore",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1",
+      "CORP\\Domain Users@group-d1#role-2"
+     ]
+    }
+   },
+   {
+    "kind": "VSCanDestroy",
+    "start": {
+     "value": "p:CORP\\eve",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks; delete/overwrite files on datastore vsanDatastore",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1",
+      "CORP\\Domain Users@group-d1#role-2"
+     ]
+    }
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:CORP\\it-delegates",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:host-1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the host",
+     "granted_by": [
+      "CORP\\it-delegates@datacenter-1#role1005"
+     ]
+    }
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:CORP\\it-delegates",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:host-2",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the host",
+     "granted_by": [
+      "CORP\\it-delegates@datacenter-1#role1005"
+     ]
+    }
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:CORP\\it-delegates",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:host-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the host",
+     "granted_by": [
+      "CORP\\it-delegates@datacenter-1#role1005"
+     ]
+    }
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:CORP\\it-delegates",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "CORP\\it-delegates@datacenter-1#role1005"
+     ]
+    }
+   },
+   {
+    "kind": "VSGuestExec",
+    "start": {
+     "value": "p:CORP\\it-delegates",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "CORP\\it-delegates@datacenter-1#role1005"
+     ]
+    }
+   },
+   {
+    "kind": "VSConsoleAccess",
+    "start": {
+     "value": "p:CORP\\it-delegates",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "CORP\\it-delegates@datacenter-1#role1005"
+     ]
+    }
+   },
+   {
+    "kind": "VSDiskTheft",
+    "start": {
+     "value": "p:CORP\\it-delegates",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "CORP\\it-delegates@datacenter-1#role1005"
+     ]
+    }
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:CORP\\it-delegates",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-2",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "CORP\\it-delegates@datacenter-1#role1005"
+     ]
+    }
+   },
+   {
+    "kind": "VSGuestExec",
+    "start": {
+     "value": "p:CORP\\it-delegates",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-2",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "CORP\\it-delegates@datacenter-1#role1005"
+     ]
+    }
+   },
+   {
+    "kind": "VSConsoleAccess",
+    "start": {
+     "value": "p:CORP\\it-delegates",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-2",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "CORP\\it-delegates@datacenter-1#role1005"
+     ]
+    }
+   },
+   {
+    "kind": "VSDiskTheft",
+    "start": {
+     "value": "p:CORP\\it-delegates",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-2",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "CORP\\it-delegates@datacenter-1#role1005"
+     ]
+    }
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:CORP\\it-delegates",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks; delete/overwrite files on datastore vsanDatastore",
+     "granted_by": [
+      "CORP\\it-delegates@datacenter-1#role1005"
+     ]
+    }
+   },
+   {
+    "kind": "VSGuestExec",
+    "start": {
+     "value": "p:CORP\\it-delegates",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks; delete/overwrite files on datastore vsanDatastore",
+     "granted_by": [
+      "CORP\\it-delegates@datacenter-1#role1005"
+     ]
+    }
+   },
+   {
+    "kind": "VSConsoleAccess",
+    "start": {
+     "value": "p:CORP\\it-delegates",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks; delete/overwrite files on datastore vsanDatastore",
+     "granted_by": [
+      "CORP\\it-delegates@datacenter-1#role1005"
+     ]
+    }
+   },
+   {
+    "kind": "VSDiskTheft",
+    "start": {
+     "value": "p:CORP\\it-delegates",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks; delete/overwrite files on datastore vsanDatastore",
+     "granted_by": [
+      "CORP\\it-delegates@datacenter-1#role1005"
+     ]
+    }
+   },
+   {
+    "kind": "VSCanDestroy",
+    "start": {
+     "value": "p:CORP\\it-delegates",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks; delete/overwrite files on datastore vsanDatastore",
+     "granted_by": [
+      "CORP\\it-delegates@datacenter-1#role1005"
+     ]
+    }
+   },
+   {
+    "kind": "VSDiskTheft",
+    "start": {
+     "value": "p:CORP\\svc-veeam",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "download VMDKs from datastore vsanDatastore",
+     "granted_by": [
+      "CORP\\svc-veeam@group-s1#role1002"
+     ]
+    }
+   },
+   {
+    "kind": "VSDiskTheft",
+    "start": {
+     "value": "p:CORP\\svc-veeam",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-2",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "download VMDKs from datastore vsanDatastore",
+     "granted_by": [
+      "CORP\\svc-veeam@group-s1#role1002"
+     ]
+    }
+   },
+   {
+    "kind": "VSDiskTheft",
+    "start": {
+     "value": "p:CORP\\svc-veeam",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "download VMDKs from datastore vsanDatastore; delete/overwrite files on datastore vsanDatastore",
+     "granted_by": [
+      "CORP\\svc-veeam@group-s1#role1002"
+     ]
+    }
+   },
+   {
+    "kind": "VSCanDestroy",
+    "start": {
+     "value": "p:CORP\\svc-veeam",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "download VMDKs from datastore vsanDatastore; delete/overwrite files on datastore vsanDatastore",
+     "granted_by": [
+      "CORP\\svc-veeam@group-s1#role1002"
+     ]
+    }
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:CORP\\vSphere-Admins",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:group-d1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator on the vCenter root",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:CORP\\vSphere-Admins",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:host-1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the host",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:CORP\\vSphere-Admins",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:host-2",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the host",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:CORP\\vSphere-Admins",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:host-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the host",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:CORP\\vSphere-Admins",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSGuestExec",
+    "start": {
+     "value": "p:CORP\\vSphere-Admins",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSConsoleAccess",
+    "start": {
+     "value": "p:CORP\\vSphere-Admins",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSDiskTheft",
+    "start": {
+     "value": "p:CORP\\vSphere-Admins",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:CORP\\vSphere-Admins",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-2",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSGuestExec",
+    "start": {
+     "value": "p:CORP\\vSphere-Admins",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-2",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSConsoleAccess",
+    "start": {
+     "value": "p:CORP\\vSphere-Admins",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-2",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSDiskTheft",
+    "start": {
+     "value": "p:CORP\\vSphere-Admins",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-2",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:CORP\\vSphere-Admins",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks; delete/overwrite files on datastore vsanDatastore",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSGuestExec",
+    "start": {
+     "value": "p:CORP\\vSphere-Admins",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks; delete/overwrite files on datastore vsanDatastore",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSConsoleAccess",
+    "start": {
+     "value": "p:CORP\\vSphere-Admins",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks; delete/overwrite files on datastore vsanDatastore",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSDiskTheft",
+    "start": {
+     "value": "p:CORP\\vSphere-Admins",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks; delete/overwrite files on datastore vsanDatastore",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSCanDestroy",
+    "start": {
+     "value": "p:CORP\\vSphere-Admins",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks; delete/overwrite files on datastore vsanDatastore",
+     "granted_by": [
+      "CORP\\vSphere-Admins@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:VSPHERE.LOCAL\\Administrators",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:group-d1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator on the vCenter root",
+     "granted_by": [
+      "VSPHERE.LOCAL\\Administrators@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:VSPHERE.LOCAL\\Administrators",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:host-1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the host",
+     "granted_by": [
+      "VSPHERE.LOCAL\\Administrators@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:VSPHERE.LOCAL\\Administrators",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:host-2",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the host",
+     "granted_by": [
+      "VSPHERE.LOCAL\\Administrators@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:VSPHERE.LOCAL\\Administrators",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:host-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the host",
+     "granted_by": [
+      "VSPHERE.LOCAL\\Administrators@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:VSPHERE.LOCAL\\Administrators",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "VSPHERE.LOCAL\\Administrators@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSGuestExec",
+    "start": {
+     "value": "p:VSPHERE.LOCAL\\Administrators",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "VSPHERE.LOCAL\\Administrators@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSConsoleAccess",
+    "start": {
+     "value": "p:VSPHERE.LOCAL\\Administrators",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "VSPHERE.LOCAL\\Administrators@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSDiskTheft",
+    "start": {
+     "value": "p:VSPHERE.LOCAL\\Administrators",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-1",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "VSPHERE.LOCAL\\Administrators@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:VSPHERE.LOCAL\\Administrators",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-2",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "VSPHERE.LOCAL\\Administrators@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSGuestExec",
+    "start": {
+     "value": "p:VSPHERE.LOCAL\\Administrators",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-2",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "VSPHERE.LOCAL\\Administrators@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSConsoleAccess",
+    "start": {
+     "value": "p:VSPHERE.LOCAL\\Administrators",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-2",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "VSPHERE.LOCAL\\Administrators@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSDiskTheft",
+    "start": {
+     "value": "p:VSPHERE.LOCAL\\Administrators",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-2",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks",
+     "granted_by": [
+      "VSPHERE.LOCAL\\Administrators@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSFullControl",
+    "start": {
+     "value": "p:VSPHERE.LOCAL\\Administrators",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks; delete/overwrite files on datastore vsanDatastore",
+     "granted_by": [
+      "VSPHERE.LOCAL\\Administrators@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSGuestExec",
+    "start": {
+     "value": "p:VSPHERE.LOCAL\\Administrators",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks; delete/overwrite files on datastore vsanDatastore",
+     "granted_by": [
+      "VSPHERE.LOCAL\\Administrators@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSConsoleAccess",
+    "start": {
+     "value": "p:VSPHERE.LOCAL\\Administrators",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks; delete/overwrite files on datastore vsanDatastore",
+     "granted_by": [
+      "VSPHERE.LOCAL\\Administrators@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSDiskTheft",
+    "start": {
+     "value": "p:VSPHERE.LOCAL\\Administrators",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks; delete/overwrite files on datastore vsanDatastore",
+     "granted_by": [
+      "VSPHERE.LOCAL\\Administrators@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSCanDestroy",
+    "start": {
+     "value": "p:VSPHERE.LOCAL\\Administrators",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "e:vm-3",
+     "match_by": "id"
+    },
+    "properties": {
+     "details": "Administrator-equivalent on the VM; run programs inside the guest via VMware Tools; interactive console (keyboard/video), e.g. boot to recovery; download the VM's disks; delete/overwrite files on datastore vsanDatastore",
+     "granted_by": [
+      "VSPHERE.LOCAL\\Administrators@group-d1#role-1"
+     ]
+    }
+   },
+   {
+    "kind": "VSControlsIdentity",
+    "start": {
+     "value": "d:CORP",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "p:CORP\\AppTeam",
+     "match_by": "id"
+    },
+    "properties": {}
+   },
+   {
+    "kind": "VSControlsIdentity",
+    "start": {
+     "value": "d:CORP",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "p:CORP\\Domain Users",
+     "match_by": "id"
+    },
+    "properties": {}
+   },
+   {
+    "kind": "VSControlsIdentity",
+    "start": {
+     "value": "d:CORP",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "p:CORP\\Helpdesk",
+     "match_by": "id"
+    },
+    "properties": {}
+   },
+   {
+    "kind": "VSControlsIdentity",
+    "start": {
+     "value": "d:CORP",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "p:CORP\\alice",
+     "match_by": "id"
+    },
+    "properties": {}
+   },
+   {
+    "kind": "VSControlsIdentity",
+    "start": {
+     "value": "d:CORP",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "p:CORP\\bob",
+     "match_by": "id"
+    },
+    "properties": {}
+   },
+   {
+    "kind": "VSControlsIdentity",
+    "start": {
+     "value": "d:CORP",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "p:CORP\\carol",
+     "match_by": "id"
+    },
+    "properties": {}
+   },
+   {
+    "kind": "VSControlsIdentity",
+    "start": {
+     "value": "d:CORP",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "p:CORP\\dave",
+     "match_by": "id"
+    },
+    "properties": {}
+   },
+   {
+    "kind": "VSControlsIdentity",
+    "start": {
+     "value": "d:CORP",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "p:CORP\\esx-ops",
+     "match_by": "id"
+    },
+    "properties": {}
+   },
+   {
+    "kind": "VSControlsIdentity",
+    "start": {
+     "value": "d:CORP",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "p:CORP\\eve",
+     "match_by": "id"
+    },
+    "properties": {}
+   },
+   {
+    "kind": "VSControlsIdentity",
+    "start": {
+     "value": "d:CORP",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "p:CORP\\it-delegates",
+     "match_by": "id"
+    },
+    "properties": {}
+   },
+   {
+    "kind": "VSControlsIdentity",
+    "start": {
+     "value": "d:CORP",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "p:CORP\\svc-veeam",
+     "match_by": "id"
+    },
+    "properties": {}
+   },
+   {
+    "kind": "VSControlsIdentity",
+    "start": {
+     "value": "d:CORP",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "p:CORP\\vSphere-Admins",
+     "match_by": "id"
+    },
+    "properties": {}
+   },
+   {
+    "kind": "VSHostsDomainController",
+    "start": {
+     "value": "e:vm-1",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "d:CORP",
+     "match_by": "id"
+    },
+    "properties": {}
+   },
+   {
+    "kind": "VSHostsDomainController",
+    "start": {
+     "value": "e:vm-2",
+     "match_by": "id"
+    },
+    "end": {
+     "value": "d:CORP",
+     "match_by": "id"
+    },
+    "properties": {}
+   }
+  ]
+ }
+}
