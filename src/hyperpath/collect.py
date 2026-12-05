@@ -103,7 +103,9 @@ def collect(server: str, user: str, password: str, port: int = 443, insecure: bo
                 rp = _try(lambda o=o: o.resourcePool._moId if o.resourcePool else None, "resourcePool")
                 if rp and rp != e.parent:
                     e.alt_parents = [rp]
-                e.host = _try(lambda o=o: o.runtime.host._moId if o.runtime.host else None, "host")
+                e.host = _try(lambda o=o: o.runtime.host._moId, "host") or _try(
+                    lambda o=o: o.summary.runtime.host._moId, "host"
+                )
                 e.datastores = _try(lambda o=o: [d._moId for d in o.datastore], "datastores") or []
             ents[e.moid] = e
             raw.append((o, e))

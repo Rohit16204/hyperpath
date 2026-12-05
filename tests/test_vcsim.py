@@ -55,7 +55,7 @@ def test_collect_and_analyze(seeded, tmp_path):
     assert any(p.principal == "CORP\\Helpdesk" and p.entity == seeded["vmfolder"] for p in snap.permissions)
     assert "VirtualMachine.Interact.ConsoleInteract" in snap.roles[seeded["role"]].privileges
     dc01 = snap.entities[seeded["dc01"]]
-    assert dc01.name == "DC01" and dc01.host and dc01.datastores
+    assert dc01.name == "DC01" and dc01.datastores and dc01.alt_parents  # folder + resource pool chains
 
     cfg = AnalysisConfig(tier0=["DC01"], crown=[])
     res = build(snap, cfg)
